@@ -33,34 +33,34 @@ export function ProjectCard({ project, onClick }: ProjectCardProps) {
     <div
       onClick={onClick}
       className="bg-white rounded-lg shadow-sm border border-gray-200 p-4 cursor-pointer hover:shadow-md transition-shadow"
-      data-oid="ymx5h_s">
+      data-oid="eh6ayhu">
 
       <h3
         className="font-semibold text-lg text-gray-900 mb-2"
-        data-oid="djq_q4f">
+        data-oid="sldj4pl">
 
         {project.name}
       </h3>
 
       <div
         className="flex flex-col gap-1 text-sm text-gray-600"
-        data-oid="93_a4gl">
+        data-oid="5wuytox">
 
-        <div className="flex justify-between" data-oid="gkmf.rj">
-          <span data-oid="fcqxj1l">Tasks:</span>
-          <span className="font-medium" data-oid="br0xa9j">
+        <div className="flex justify-between" data-oid="b8kughx">
+          <span data-oid=".ld0snf">Tasks:</span>
+          <span className="font-medium" data-oid="3ksv4pn">
             {totalTasks}
           </span>
         </div>
-        <div className="flex justify-between" data-oid=".bs.b7w">
-          <span data-oid="5cu9dnc">Time entries:</span>
-          <span className="font-medium" data-oid="ujxz8s8">
+        <div className="flex justify-between" data-oid="he778r1">
+          <span data-oid="pmg9trl">Time entries:</span>
+          <span className="font-medium" data-oid="lqlit6o">
             {totalTimesheets}
           </span>
         </div>
-        <div className="flex justify-between" data-oid="58qxax8">
-          <span data-oid="ty9:9ju">Total time:</span>
-          <span className="font-medium text-blue-600" data-oid="39ymcs-">
+        <div className="flex justify-between" data-oid="metgx8c">
+          <span data-oid="abg75u5">Total time:</span>
+          <span className="font-medium text-blue-600" data-oid="p9sari5">
             {formatDuration(totalTime)}
           </span>
         </div>

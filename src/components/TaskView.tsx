@@ -55,74 +55,74 @@ export function TaskView({ task, onAddTimesheet, onBack }: TaskViewProps) {
   );
 
   return (
-    <div className="p-4" data-oid="hhp9bsg">
-      <div className="flex items-center gap-2 mb-6" data-oid=":48n20v">
+    <div className="p-4" data-oid="qi.sz7o">
+      <div className="flex items-center gap-2 mb-6" data-oid="x8mue5_">
         <button
           onClick={onBack}
           className="p-2 hover:bg-gray-100 rounded-lg transition-colors"
-          data-oid="4yuq5ih">
+          data-oid="3u3b:q_">
 
           ←
         </button>
-        <h1 className="text-2xl font-bold text-gray-900" data-oid="d-iumuy">
+        <h1 className="text-2xl font-bold text-gray-900" data-oid="i3k125p">
           {task.name}
         </h1>
       </div>
 
-      <div className="mb-6" data-oid="17k2m_c">
+      <div className="mb-6" data-oid="uemf_7k">
         <Timer
           onStart={handleTimerStart}
           onStop={handleTimerStop}
           isRunning={isTimerRunning}
-          data-oid="kj8unxr" />
+          data-oid="f6ppyl6" />
 
 
         {isTimerRunning &&
-        <div className="mt-4" data-oid="f_w8pjo">
+        <div className="mt-4" data-oid="io:38b:">
             <input
             type="text"
             placeholder="Add a note (optional)"
             value={note}
             onChange={(e) => setNote(e.target.value)}
             className="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
-            data-oid="-njw20r" />
+            data-oid="jkb-apu" />
 
           </div>
         }
       </div>
 
-      <div className="mb-6" data-oid="sjf7d4l">
+      <div className="mb-6" data-oid="z1o-5ww">
         <h2
           className="text-lg font-semibold text-gray-900 mb-2"
-          data-oid="iem4lh9">
+          data-oid="cin:ahn">
 
           Time Entries ({task.timesheets.length})
         </h2>
-        <p className="text-sm text-gray-600 mb-4" data-oid="-dh0ws6">
+        <p className="text-sm text-gray-600 mb-4" data-oid="0nk5p5f">
           Total time:{" "}
-          <span className="font-medium text-blue-600" data-oid="ul5vvib">
+          <span className="font-medium text-blue-600" data-oid="u..-xur">
             {formatTime(totalTime)}
           </span>
         </p>
 
-        <div className="space-y-3" data-oid="nx1po-q">
+        <div className="space-y-3" data-oid="g2fui6a">
           {task.timesheets.map((timesheet) =>
           <div
             key={timesheet.id}
             className="bg-white border border-gray-200 rounded-lg p-4"
-            data-oid="i84h546">
+            data-oid="o79g4ny">
 
               <div
               className="flex justify-between items-start mb-2"
-              data-oid="55t3yd1">
+              data-oid="-em5328">
 
-                <div className="text-sm text-gray-600" data-oid="68m0e:l">
+                <div className="text-sm text-gray-600" data-oid="g6h3-zp">
                   {formatDateTime(timesheet.start)} -{" "}
                   {formatDateTime(timesheet.end)}
                 </div>
                 <div
                 className="text-sm font-medium text-blue-600"
-                data-oid="8fartf5">
+                data-oid="dyycayj">
 
                   {formatTime(timesheet.duration)}
                 </div>
@@ -131,7 +131,7 @@ export function TaskView({ task, onAddTimesheet, onBack }: TaskViewProps) {
               {timesheet.note &&
             <div
               className="text-sm text-gray-800 bg-gray-50 p-2 rounded"
-              data-oid="knodokm">
+              data-oid="al9lmy6">
 
                   {timesheet.note}
                 </div>
@@ -140,7 +140,7 @@ export function TaskView({ task, onAddTimesheet, onBack }: TaskViewProps) {
           )}
 
           {task.timesheets.length === 0 &&
-          <div className="text-center py-8 text-gray-500" data-oid="rpwrmgu">
+          <div className="text-center py-8 text-gray-500" data-oid="3r5nv:q">
               No time entries yet. Start the timer to track your work!
             </div>
           }

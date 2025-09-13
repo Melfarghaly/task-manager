@@ -63,21 +63,21 @@ export function Timer({
   return (
     <div
       className="flex flex-col items-center gap-4 p-4 bg-gray-50 rounded-lg"
-      data-oid="guforys">
+      data-oid="p:f5saz">
 
       <div
         className="text-3xl font-mono font-bold text-gray-900"
-        data-oid="h.wv40h">
+        data-oid=":xwqqw:">
 
         {formatTime(elapsed)}
       </div>
 
-      <div className="flex gap-2" data-oid="90ufk:b">
+      <div className="flex gap-2" data-oid=".u9ri4b">
         {!isRunning ?
         <button
           onClick={handleStart}
           className="px-6 py-2 bg-green-500 text-white rounded-lg hover:bg-green-600 transition-colors font-medium"
-          data-oid="6itsnma">
+          data-oid="4vgo5z4">
 
             Start
           </button> :
@@ -85,7 +85,7 @@ export function Timer({
         <button
           onClick={handleStop}
           className="px-6 py-2 bg-red-500 text-white rounded-lg hover:bg-red-600 transition-colors font-medium"
-          data-oid="0hj0pil">
+          data-oid="swkwl6.">
 
             Stop
           </button>

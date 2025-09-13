@@ -53,7 +53,7 @@ export function ProjectView({
         onAddTimesheet(selectedTask.id, start, end, note)
         }
         onBack={() => setSelectedTask(null)}
-        data-oid="ylpc8sn" />);
+        data-oid="h0xbr87" />);
 
 
   }
@@ -69,28 +69,28 @@ export function ProjectView({
   );
 
   return (
-    <div className="p-4" data-oid="le3q0zw">
-      <div className="flex items-center gap-2 mb-6" data-oid="z5yp:.b">
+    <div className="p-4" data-oid="-vhna8n">
+      <div className="flex items-center gap-2 mb-6" data-oid="kc5m0et">
         <button
           onClick={onBack}
           className="p-2 hover:bg-gray-100 rounded-lg transition-colors"
-          data-oid="zk7idkl">
+          data-oid="881l:24">
 
           ←
         </button>
-        <h1 className="text-2xl font-bold text-gray-900" data-oid="uvg1xfp">
+        <h1 className="text-2xl font-bold text-gray-900" data-oid="1oolqo.">
           {project.name}
         </h1>
       </div>
 
-      <div className="mb-6 p-4 bg-blue-50 rounded-lg" data-oid="ni4j_xq">
-        <div className="flex justify-between items-center" data-oid="mn8zi1:">
-          <span className="text-gray-700" data-oid="9rkmpyg">
+      <div className="mb-6 p-4 bg-blue-50 rounded-lg" data-oid="2t8vwgd">
+        <div className="flex justify-between items-center" data-oid="cy2fzz_">
+          <span className="text-gray-700" data-oid=".801nk-">
             Total project time:
           </span>
           <span
             className="text-lg font-semibold text-blue-600"
-            data-oid="yb2d-.3">
+            data-oid="re0y8gj">
 
             {formatTime(totalTime)}
           </span>
@@ -99,23 +99,23 @@ export function ProjectView({
 
       <div
         className="flex justify-between items-center mb-4"
-        data-oid="7alq7_v">
+        data-oid="brunix0">
 
-        <h2 className="text-lg font-semibold text-gray-900" data-oid="j_ouh95">
+        <h2 className="text-lg font-semibold text-gray-900" data-oid=":x80880">
           Tasks ({project.tasks.length})
         </h2>
         <button
           onClick={() => setShowNewTaskForm(true)}
           className="px-4 py-2 bg-blue-500 text-white rounded-lg hover:bg-blue-600 transition-colors font-medium"
-          data-oid="k4nf29h">
+          data-oid="eloltj6">
 
           Add Task
         </button>
       </div>
 
       {showNewTaskForm &&
-      <div className="mb-4 p-4 bg-gray-50 rounded-lg" data-oid="6ice20c">
-          <div className="flex gap-2" data-oid="vdx4rxi">
+      <div className="mb-4 p-4 bg-gray-50 rounded-lg" data-oid="3ymx4hz">
+          <div className="flex gap-2" data-oid="y537g2h">
             <input
             type="text"
             placeholder="Task name"
@@ -124,14 +124,14 @@ export function ProjectView({
             className="flex-1 p-2 border border-gray-300 rounded focus:ring-2 focus:ring-blue-500 focus:border-transparent"
             onKeyPress={(e) => e.key === "Enter" && handleAddTask()}
             autoFocus
-            data-oid="j7gwz7k" />
+            data-oid="bbpxe::" />
 
 
             <button
             onClick={handleAddTask}
             disabled={!newTaskName.trim()}
             className="px-4 py-2 bg-green-500 text-white rounded hover:bg-green-600 disabled:bg-gray-300 transition-colors"
-            data-oid=":vy3ano">
+            data-oid="7o1zl2z">
 
               Add
             </button>
@@ -141,7 +141,7 @@ export function ProjectView({
               setNewTaskName("");
             }}
             className="px-4 py-2 bg-gray-500 text-white rounded hover:bg-gray-600 transition-colors"
-            data-oid="5jqumh0">
+            data-oid="c8-ucxb">
 
               Cancel
             </button>
@@ -149,7 +149,7 @@ export function ProjectView({
         </div>
       }
 
-      <div className="space-y-3" data-oid=":ghpb5_">
+      <div className="space-y-3" data-oid="5fwz23c">
         {project.tasks.map((task) => {
           const taskTime = task.timesheets.reduce(
             (sum, timesheet) => sum + timesheet.duration,
@@ -161,24 +161,24 @@ export function ProjectView({
               key={task.id}
               onClick={() => setSelectedTask(task)}
               className="bg-white border border-gray-200 rounded-lg p-4 cursor-pointer hover:shadow-md transition-shadow"
-              data-oid=".q5zo-n">
+              data-oid="y:ozdnm">
 
               <div
                 className="flex justify-between items-center mb-2"
-                data-oid="n9n.iz2">
+                data-oid=":85m:v7">
 
-                <h3 className="font-medium text-gray-900" data-oid="re18a7y">
+                <h3 className="font-medium text-gray-900" data-oid="yu8e-os">
                   {task.name}
                 </h3>
                 <span
                   className="text-sm font-medium text-blue-600"
-                  data-oid="ub:p.d7">
+                  data-oid="t:fa5.a">
 
                   {formatTime(taskTime)}
                 </span>
               </div>
 
-              <div className="text-sm text-gray-600" data-oid="2fga77m">
+              <div className="text-sm text-gray-600" data-oid="tc6xrn.">
                 {task.timesheets.length} time{" "}
                 {task.timesheets.length === 1 ? "entry" : "entries"}
               </div>
@@ -187,7 +187,7 @@ export function ProjectView({
         })}
 
         {project.tasks.length === 0 &&
-        <div className="text-center py-8 text-gray-500" data-oid="lkv05i3">
+        <div className="text-center py-8 text-gray-500" data-oid="9vrmq3v">
             No tasks yet. Add your first task to get started!
           </div>
         }
